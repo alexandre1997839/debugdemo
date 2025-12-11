@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "wQjYvDCyzps=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\alexa\\OneDrive\\Área de Trabalho\\Coursera\\dotnet\\debugdemo\\debugdemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alexa\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.11\\microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "C:\\Users\\alexa\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
